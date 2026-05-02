@@ -1,0 +1,56 @@
+name: Bug report
+description: Report a reproducible bug in the project.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to file a bug report. The more detail you provide, the faster the fix.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: A clear and concise description of the bug.
+      placeholder: Training crashes with an OOM on a machine with 16GB of GPU memory.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Minimal steps a maintainer can follow to hit the same error.
+      placeholder: |
+        1. `pip install -r requirements.txt`
+        2. Download the Kaggle COVID-19 radiography dataset into `data/images/`
+        3. Run `jupyter lab notebooks/01_disease_classification.ipynb` and execute all cells
+        4. See error in the ResNet50 training cell
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      placeholder: Training should fit in 16GB GPU memory with default batch size.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Paste the full traceback if applicable.
+      render: shell
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: macOS 14.5, Python 3.11, tensorflow 2.15.0, Keras 3.0.0
+    validations:
+      required: true
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Screenshots, related issues, or anything else that helps.
