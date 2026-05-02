@@ -4,7 +4,7 @@ pandas>=2.0.0
 scipy>=1.11.0
 
 # Deep learning (project uses Keras / TensorFlow for ResNet50)
-tensorflow>=2.15.0
+tensorflow>=2.21.0
 keras>=3.0.0
 
 # Alternative PyTorch path (optional, for reproducing the ResNet50 baseline)
