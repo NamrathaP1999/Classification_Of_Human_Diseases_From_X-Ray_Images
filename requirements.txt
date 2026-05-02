@@ -1,7 +1,7 @@
 # Core
 numpy>=2.4.4
 pandas>=2.0.0
-scipy>=1.11.0
+scipy>=1.17.1
 
 # Deep learning (project uses Keras / TensorFlow for ResNet50)
 tensorflow>=2.21.0
