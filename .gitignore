@@ -1,0 +1,56 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_meta
+
+# pyenv / pipenv
+.python-version
+Pipfile.lock
+
+# Models / checkpoints
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+checkpoints/
+runs/
+
+# Image datasets (live outside repo; only small metadata CSVs are tracked under data/)
+data/images/
+data/raw/
+*.zip
+*.tar.gz
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
+tmp/
+.cache/
