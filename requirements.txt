@@ -12,7 +12,7 @@ torch>=2.2.0
 torchvision>=0.17.0
 
 # Image processing
-Pillow>=10.0.0
+Pillow>=12.2.0
 opencv-python>=4.8.0
 
 # ML utilities
