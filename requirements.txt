@@ -9,7 +9,7 @@ keras>=3.0.0
 
 # Alternative PyTorch path (optional, for reproducing the ResNet50 baseline)
 torch>=2.2.0
-torchvision>=0.17.0
+torchvision>=0.26.0
 
 # Image processing
 Pillow>=10.0.0
